@@ -1,0 +1,14 @@
+# Arduino / Embedded C build artifacts
+build/
+*.hex
+*.elf
+*.bin
+*.eep
+*.tmp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
